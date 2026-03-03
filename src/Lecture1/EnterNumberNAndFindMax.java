@@ -39,7 +39,8 @@ public class EnterNumberNAndFindMax {
                     max=x;
             }
         }
-        System.out.println("Max value: "+max);
+        System.out.println("Max: "+max);
     }
 
 }
+
